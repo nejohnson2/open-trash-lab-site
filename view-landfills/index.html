@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Search Landfills | Open Trash Lab</title>
+	<meta name="description" content="Open Trash Lab: projects, events and research to help citizens understand urban waste.">
+	<link rel="shortcut icon" href="../img/icon-trash-can2.ico">
+	<link href="../css/bootstrap.min.css" rel="stylesheet">
+	<link href="../css/landfill-info.css" rel="stylesheet">
+	<link href="../css/style.css" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=Open+Sans:400,300,600,700,800&display=swap" rel="stylesheet">
+
+</head>
+<body>
+<div id="wrap">
+	<div id="mainHeader" class="container-narrow">
+		<div id="navigation">
+			<a href="../projects/">【 PROJECTS 】</a>
+			<a href="../events/">【 EVENTS 】</a>
+			<a href="../research/">【 RESEARCH 】</a>
+			<a href="../about/">【 ABOUT 】</a>
+		</div>
+		<a href="../"><img src="../img/banner.png" alt="Open Trash Lab"></a>
+	</div>
+<div class="container-narrow">
+	<h2 style="margin-left:40px;font-weight:300;">Search Landfills <span style="color:#00AEEF;">›</span></h2>
+	<hr>
+	<h4>Facilities: <span id="count">loading</span></h4>
+	<p><small>* Data collected from the EPA Echo Database in 2013 (SIC code 4953, refuse systems). It is not kept up to date. For current records, visit <a href="https://echo.epa.gov">EPA ECHO</a>.</small></p>
+	<div class="filters">
+		<input type="search" id="q" class="form-control" placeholder="Search by name, street or city" aria-label="Search landfills">
+		<select id="state" class="form-control" aria-label="State"><option value="">All states</option></select>
+	</div>
+	<div class="table-responsive">
+	<table class="table table-hover">
+		<thead><tr><th>#</th><th>Facility Name</th><th>Facility Street</th><th>City</th><th>State</th><th>Last Inspected</th></tr></thead>
+		<tbody id="rows"></tbody>
+	</table>
+	</div>
+</div>
+<script>
+fetch("../data/landfills.json").then(function(r) { if (!r.ok) throw 0; return r.json(); }).then(function(data) {
+  var q = document.getElementById("q"), st = document.getElementById("state"), body = document.getElementById("rows");
+  Array.from(new Set(data.map(function(d) { return d.Facility_State; }))).sort().forEach(function(s) { st.add(new Option(s, s)); });
+  function show() {
+    var t = q.value.trim().toLowerCase(), n = 0, frag = document.createDocumentFragment();
+    data.forEach(function(d) {
+      if (st.value && d.Facility_State !== st.value) return;
+      if (t && [d.Facility_Name, d.Facility_Street, d.Facility_City].join(" ").toLowerCase().indexOf(t) < 0) return;
+      var tr = document.createElement("tr");
+      [++n, d.Facility_Name, d.Facility_Street, d.Facility_City, d.Facility_State, d.DateofLastInsp].forEach(function(v) {
+        var td = document.createElement("td"); td.textContent = v || ""; tr.appendChild(td); });
+      frag.appendChild(tr);
+    });
+    body.replaceChildren(frag); document.getElementById("count").textContent = n.toLocaleString();
+  }
+  q.addEventListener("input", show); st.addEventListener("change", show); show();
+}).catch(function() { document.getElementById("count").textContent = "the list could not load"; });
+</script>
+</div>
+</body>
+</html>

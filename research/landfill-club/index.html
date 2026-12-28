@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>EcoHack: Landfill Club | Open Trash Lab</title>
+	<meta name="description" content="Open Trash Lab: projects, events and research to help citizens understand urban waste.">
+	<link rel="shortcut icon" href="../../img/icon-trash-can2.ico">
+	<link href="../../css/bootstrap.min.css" rel="stylesheet">
+	<link href="../../css/landfill-info.css" rel="stylesheet">
+	<link href="../../css/style.css" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=Open+Sans:400,300,600,700,800&display=swap" rel="stylesheet">
+
+</head>
+<body>
+<div id="wrap">
+	<div id="mainHeader" class="container-narrow">
+		<div id="navigation">
+			<a href="../../projects/">【 PROJECTS 】</a>
+			<a href="../../events/">【 EVENTS 】</a>
+			<a href="../../research/">【 RESEARCH 】</a>
+			<a href="../../about/">【 ABOUT 】</a>
+		</div>
+		<a href="../../"><img src="../../img/banner.png" alt="Open Trash Lab"></a>
+	</div>
+<div class="container-narrow">
+	<h2 style="margin-left:40px;font-weight:300;">EcoHack: Landfill Club <span style="color:#00AEEF;">›</span></h2>
+	<hr>
+</div>	
+
+<div id="avisit" class="container-supernarrow" >
+
+	<p>EcoHack is about using technology to improve and better understand our natural environment, creating things that will have an impact, with no restrictions on how you get there.</p>
+	<p>In the past, EcoHack has hosted everything from creating data visualizations to building kites. We've seen people crack open a scientific database of plant species and we've seen people try build maps to help share news about forest loss. The format is flexible, the outcomes are meaningful, and the weekend is fun!</p>
+	<p>This year at EcoHack, a group of data enthusiasts began to explore data concerning landfills throughout the United States.  The day began with conversations surrounding data validity and sources of data which are sparse.  We did, however, discover that some states keep excellent records regarding landfills <img src="../../img/ecohack/landfill-viz.png" style="margin-bottom: 40px; float: left;" alt="">while others lack.  For example, the state of California has tonnage records dating back to 1990 which can be <a href="http://www.calrecycle.ca.gov/SWFacilities/Landfills/tonnages/">accessed online</a>.</p>
+	<p>The EPA on the other hand, has an abundance of data which several people during the day began to explore.  One of the greatest challenges with this exploration is the fact that there is no programmable means of accessing this data.  The EPA has <a href="http://echo.epa.gov/web_services">web services</a> and <a href="http://echo.epa.gov/system/files/ECHO-DFR_Rest_Services.pdf">a REST services</a> but we were unable to get this to work.  This is unfortunate because it forces researchers to manually download data sets from their database which is not only time consuming but prevents any type of visualization to be realtime.  If the EPA updates, one row or column in their data, then the researcher must go back and redownload the data.</p>
+	<p>The <a href="http://echo.epa.gov/whats_new/ECHO-2.1">EPA does state</a> that they are upgrading their database and have recently released a version 2.1 which has better search features and is another step in their roadmap to deploy a full (and working) API.</p>
+	
+	<p>Other researchers throughout the day discovered <a href="http://www.businessinsider.com/worlds-largest-dumps-2011-2?op=1">previous reporting on landfills</a> in particular related to the largest landfill in the world.  The images of these landfills were widely discussed and presented a great deal of other questions.  One of the primary questions is how big are these landfills?  How can we relate <img src="https://static3.businessinsider.com/image/4d51b72accd1d5f72f040000-1200/johnson-county-landfill-in-shawnee-ks-is-the-largest-in-the-midwest-us-at-over-1000-acres.jpg" style="margin-bottom: 40px; float: right;" alt="">to the size?  Are they the size of New York City or the size of Rhode Island?</p>
+
+	<p>Another data source we found were <a href="https://app.enigma.io/table/us.gov.epa.idea.rcr.facility/">waste incinerators</a> throughout the country.  This data is supplied also from the EPA but we used <a href="http://enigma.io">enigma.io</a> in order to find and work with the data.</p>
+	
+	<p>Finally, serval hackers spent a great deal of time working on data about landfill size that was being created by the public.  This data was taken from a <a href="http://crowdcrafting.org/app/landfill/">Crowdcrafting.org app titled Landfill Hunter</a>.  This app asks people to look at a map and outline any visible landfill in the area.  With this outline, the total area of the landfill is then calculated and stored.  This data can then be exported in json or csv format.  Beginning with this data in the morning, we realized not all of the data was constructed properly.  As such, several researchers prepared a python script which would re-organize the data appropriately.</p>
+	
+	<p>One the data was cleaned, serval people began to build a profile page for each landfill ordered by size.  This was a very interesting approach to be able to visualize landfills not only by their shape but also by their size.  This visualization, however, only accounts for around 5% of the total landfills in the country.  This is a result of pending tasks in the Crowdcrafting application.  Once all of the data collection is complete, this visualization will be completed.</p>
+	
+	<p>Official site: <a href="http://landfill.club">http://landfill.club</a>.<br>
+	Github Repo: <a href="https://github.com/tholex/trashviz">https://github.com/tholex/trashviz</a><br>
+	Titan Pad: <a href="http://titanpad.com/8efVBMrPTe">http://titanpad.com/8efVBMrPTe</a></p>
+	<br>  
+	<p>Participants: <br><span style="color: #00AEEF;">Olex Ponomarenko, Jonathan Levy, Nicholas Johnson, Kim Fisher, Elliott Walker, Emily Sturdivant, Josselin Philippe</span></p>
+
+</div>
+<style>
+#avisit img {
+	display: block;
+	width: 375px;
+	margin-left: 20px;
+	margin-right: 20px;
+	margin-top: 20px;
+	margin-bottom: 20px;
+/* 	height: 400px; */
+}
+#container-supersupernarrow {
+	width: 400px;
+}
+</style>
+</div>
+</body>
+</html>

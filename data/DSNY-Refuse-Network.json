@@ -1,0 +1,602 @@
+[
+  {
+    "FIELD1":16,
+    "Location":"105-115 Thames St Brooklyn, NY",
+    "District":"BK09",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"BFI - Thames",
+    "Lat":40.705642,
+    "Lon":-73.9287389,
+    "borocd":109
+  },
+  {
+    "FIELD1":17,
+    "Location":"105-115 Thames St Brooklyn, NY",
+    "District":"BK17",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"BFI - Thames",
+    "Lat":40.705642,
+    "Lon":-73.9287389,
+    "borocd":117
+  },
+  {
+    "FIELD1":18,
+    "Location":"110 50th St Brooklyn, NY",
+    "District":"BK07",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"IESI - 50 st",
+    "Lat":40.6500103,
+    "Lon":-74.0184878,
+    "borocd":107
+  },
+  {
+    "FIELD1":19,
+    "Location":"110 50th St Brooklyn, NY",
+    "District":"BK12",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"IESI - 50 St",
+    "Lat":40.6500103,
+    "Lon":-74.0184878,
+    "borocd":112
+  },
+  {
+    "FIELD1":20,
+    "Location":"110 50th St Brooklyn, NY",
+    "District":"BK11",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"IESI - 50 St",
+    "Lat":40.6500103,
+    "Lon":-74.0184878,
+    "borocd":111
+  },
+  {
+    "FIELD1":21,
+    "Location":"110 50th St Brooklyn, NY",
+    "District":"BK10",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"IESI - 50 St",
+    "Lat":40.6500103,
+    "Lon":-74.0184878,
+    "borocd":110
+  },
+  {
+    "FIELD1":22,
+    "Location":"127-20 34th Ave Queens, NY",
+    "District":"QN07",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"Tully",
+    "Lat":40.7606751,
+    "Lon":-73.8418776,
+    "borocd":407
+  },
+  {
+    "FIELD1":23,
+    "Location":"127-20 34th Ave Queens, NY",
+    "District":"QN11",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"Tully",
+    "Lat":40.7606751,
+    "Lon":-73.8418776,
+    "borocd":411
+  },
+  {
+    "FIELD1":24,
+    "Location":"127-20 34th Ave Queens, NY",
+    "District":"QN13",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"Tully",
+    "Lat":40.7606751,
+    "Lon":-73.8418776,
+    "borocd":413
+  },
+  {
+    "FIELD1":25,
+    "Location":"172-33 Douglas Avenue Jamaica, NY",
+    "District":"QN10",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"IESI Seneca",
+    "Lat":40.7034273,
+    "Lon":-73.7915902,
+    "borocd":410
+  },
+  {
+    "FIELD1":26,
+    "Location":"172-33 Douglas Avenue Jamaica, NY",
+    "District":"QN12",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"IESI Seneca",
+    "Lat":40.7034273,
+    "Lon":-73.7915902,
+    "borocd":412
+  },
+  {
+    "FIELD1":27,
+    "Location":"183 Raymond Blvd Newark, NJ",
+    "District":"MN01",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"Covanta - Essex",
+    "Lat":40.734691,
+    "Lon":-74.1270576,
+    "borocd":301
+  },
+  {
+    "FIELD1":28,
+    "Location":"183 Raymond Blvd Newark, NJ",
+    "District":"MN02",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"Covanta - Essex",
+    "Lat":40.734691,
+    "Lon":-74.1270576,
+    "borocd":302
+  },
+  {
+    "FIELD1":29,
+    "Location":"183 Raymond Blvd Newark, NJ",
+    "District":"MN03",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"Covanta - Essex",
+    "Lat":40.734691,
+    "Lon":-74.1270576,
+    "borocd":303
+  },
+  {
+    "FIELD1":30,
+    "Location":"183 Raymond Blvd Newark, NJ",
+    "District":"MN08",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"Covanta - Essex",
+    "Lat":40.734691,
+    "Lon":-74.1270576,
+    "borocd":308
+  },
+  {
+    "FIELD1":31,
+    "Location":"183 Raymond Blvd Newark, NJ",
+    "District":"MN05",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"Covanta - Essex",
+    "Lat":40.734691,
+    "Lon":-74.1270576,
+    "borocd":305
+  },
+  {
+    "FIELD1":32,
+    "Location":"183 Raymond Blvd Newark, NJ",
+    "District":"MN06",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"Covanta - Essex",
+    "Lat":40.734691,
+    "Lon":-74.1270576,
+    "borocd":306
+  },
+  {
+    "FIELD1":33,
+    "Location":"183 Raymond Blvd Newark, NJ",
+    "District":"MN11",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"Covanta - Essex",
+    "Lat":40.734691,
+    "Lon":-74.1270576,
+    "borocd":311
+  },
+  {
+    "FIELD1":34,
+    "Location":"183 Raymond Blvd Newark, NJ",
+    "District":"MN09",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"Covanta - Essex",
+    "Lat":40.734691,
+    "Lon":-74.1270576,
+    "borocd":309
+  },
+  {
+    "FIELD1":35,
+    "Location":"183 Raymond Blvd Newark, NJ",
+    "District":"MN10",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"Covanta - Essex",
+    "Lat":40.734691,
+    "Lon":-74.1270576,
+    "borocd":310
+  },
+  {
+    "FIELD1":36,
+    "Location":"215 Varick Ave Brooklyn, NY",
+    "District":"BK01",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"WM - Varick",
+    "Lat":40.7130285,
+    "Lon":-73.9297794,
+    "borocd":101
+  },
+  {
+    "FIELD1":37,
+    "Location":"215 Varick Ave Brooklyn, NY",
+    "District":"BK15",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"WM - Varick",
+    "Lat":40.7130285,
+    "Lon":-73.9297794,
+    "borocd":115
+  },
+  {
+    "FIELD1":38,
+    "Location":"215 Varick Ave Brooklyn, NY",
+    "District":"BK03",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"WM - Varick",
+    "Lat":40.7130285,
+    "Lon":-73.9297794,
+    "borocd":103
+  },
+  {
+    "FIELD1":39,
+    "Location":"215 Varick Ave Brooklyn, NY",
+    "District":"BK04",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"WM - Varick",
+    "Lat":40.7130285,
+    "Lon":-73.9297794,
+    "borocd":104
+  },
+  {
+    "FIELD1":40,
+    "Location":"215 Varick Ave Brooklyn, NY",
+    "District":"BK05",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"WM - Varick",
+    "Lat":40.7130285,
+    "Lon":-73.9297794,
+    "borocd":105
+  },
+  {
+    "FIELD1":41,
+    "Location":"215 Varick Ave Brooklyn, NY",
+    "District":"BK08",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"WM - Varick",
+    "Lat":40.7130285,
+    "Lon":-73.9297794,
+    "borocd":108
+  },
+  {
+    "FIELD1":42,
+    "Location":"215 Varick Ave Brooklyn, NY",
+    "District":"BK14",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"WM - Varick",
+    "Lat":40.7130285,
+    "Lon":-73.9297794,
+    "borocd":114
+  },
+  {
+    "FIELD1":43,
+    "Location":"215 Varick Ave Brooklyn, NY",
+    "District":"BK18",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"WM - Varick",
+    "Lat":40.7130285,
+    "Lon":-73.9297794,
+    "borocd":118
+  },
+  {
+    "FIELD1":44,
+    "Location":"264 Broadway Jersey City, NJ",
+    "District":"QN06",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"Veolia - Eastern",
+    "Lat":40.738522,
+    "Lon":-74.079093,
+    "borocd":406
+  },
+  {
+    "FIELD1":45,
+    "Location":"264 Broadway Jersey City, NJ",
+    "District":"QN09",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"Veolia - Eastern",
+    "Lat":40.738522,
+    "Lon":-74.079093,
+    "borocd":409
+  },
+  {
+    "FIELD1":70,
+    "Location":"30-35 Fulton St Patterson, NJ",
+    "District":"QN04",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"Veoila - Paterson",
+    "Lat":40.9236204,
+    "Lon":-74.1668865,
+    "borocd":404
+  },
+  {
+    "FIELD1":71,
+    "Location":"30-35 Fulton St Patterson, NJ",
+    "District":"QN08",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"Veoila - Paterson",
+    "Lat":40.9236204,
+    "Lon":-74.1668865,
+    "borocd":408
+  },
+  {
+    "FIELD1":72,
+    "Location":"301 Maltese Dr Totowa, NJ",
+    "District":"MN12",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"Veoila - Totowa",
+    "Lat":40.901403,
+    "Lon":-74.24722,
+    "borocd":312
+  },
+  {
+    "FIELD1":76,
+    "Location":"38-50 Review Ave Queens, NY",
+    "District":"QN01",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"WM: Review",
+    "Lat":40.9240276,
+    "Lon":-74.1643758,
+    "borocd":401
+  },
+  {
+    "FIELD1":77,
+    "Location":"38-50 Review Ave Queens, NY",
+    "District":"QN02",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"WM: Review",
+    "Lat":40.9240276,
+    "Lon":-74.1643758,
+    "borocd":402
+  },
+  {
+    "FIELD1":78,
+    "Location":"38-50 Review Ave Queens, NY",
+    "District":"QN03",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"WM: Review",
+    "Lat":40.9240276,
+    "Lon":-74.1643758,
+    "borocd":403
+  },
+  {
+    "FIELD1":79,
+    "Location":"38-50 Review Ave Queens, NY",
+    "District":"QN05",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"WM: Review",
+    "Lat":40.9240276,
+    "Lon":-74.1643758,
+    "borocd":405
+  },
+  {
+    "FIELD1":90,
+    "Location":"577 Court St Brooklyn, NY",
+    "District":"BK06",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"IESI - Court",
+    "Lat":40.672956,
+    "Lon":-74.0004121,
+    "borocd":106
+  },
+  {
+    "FIELD1":91,
+    "Location":"577 Court St Brooklyn, NY",
+    "District":"BK13",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"IESI - Court",
+    "Lat":40.672956,
+    "Lon":-74.0004121,
+    "borocd":113
+  },
+  {
+    "FIELD1":92,
+    "Location":"577 Court St Brooklyn, NY",
+    "District":"BK02",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"IESI - Court",
+    "Lat":40.672956,
+    "Lon":-74.0004121,
+    "borocd":102
+  },
+  {
+    "FIELD1":105,
+    "Location":"600 Merchants Concourse Hempstead, LI",
+    "District":"QN13A",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"Covanta - Hempstead",
+    "Lat":40.7444013,
+    "Lon":-73.5924376,
+    "borocd":413
+  },
+  {
+    "FIELD1":106,
+    "Location":"600 Merchants Concourse Hempstead, LI",
+    "District":"QN14",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"Covanta - Hempstead",
+    "Lat":40.7444013,
+    "Lon":-73.5924376,
+    "borocd":414
+  },
+  {
+    "FIELD1":107,
+    "Location":"600 West Service Rd Staten Island, NY",
+    "District":"SI01",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"SITS",
+    "Lat":40.5590834,
+    "Lon":-74.2039565,
+    "borocd":501
+  },
+  {
+    "FIELD1":108,
+    "Location":"600 West Service Rd Staten Island, NY",
+    "District":"SI02",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"SITS",
+    "Lat":40.5590834,
+    "Lon":-74.2039565,
+    "borocd":502
+  },
+  {
+    "FIELD1":109,
+    "Location":"600 West Service Rd Staten Island, NY",
+    "District":"SI03",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"SITS",
+    "Lat":40.5590834,
+    "Lon":-74.2039565,
+    "borocd":503
+  },
+  {
+    "FIELD1":153,
+    "Location":"864 Julia St Elizabeth, NJ",
+    "District":"MN04",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"WM - Julia",
+    "Lat":40.6688696,
+    "Lon":-74.1978443,
+    "borocd":304
+  },
+  {
+    "FIELD1":154,
+    "Location":"864 Julia St Elizabeth, NJ",
+    "District":"MN07",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"WM - Julia",
+    "Lat":40.6688696,
+    "Lon":-74.1978443,
+    "borocd":307
+  },
+  {
+    "FIELD1":163,
+    "Location":"941 Stanley Ave Brooklyn, NY",
+    "District":"BK16",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"WS: Stanley",
+    "Lat":40.663758,
+    "Lon":-73.874256,
+    "borocd":116
+  },
+  {
+    "FIELD1":169,
+    "Location":"98 Lincoln Ave Bronx, NY",
+    "District":"BX01",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"WM-Harlem River",
+    "Lat":40.8076777,
+    "Lon":-73.9295616,
+    "borocd":201
+  },
+  {
+    "FIELD1":170,
+    "Location":"98 Lincoln Ave Bronx, NY",
+    "District":"BX02",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"WM-Harlem River",
+    "Lat":40.8076777,
+    "Lon":-73.9295616,
+    "borocd":202
+  },
+  {
+    "FIELD1":171,
+    "Location":"98 Lincoln Ave Bronx, NY",
+    "District":"BX03",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"WM-Harlem River",
+    "Lat":40.8076777,
+    "Lon":-73.9295616,
+    "borocd":203
+  },
+  {
+    "FIELD1":172,
+    "Location":"98 Lincoln Ave Bronx, NY",
+    "District":"BX04",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"WM-Harlem River",
+    "Lat":40.8076777,
+    "Lon":-73.9295616,
+    "borocd":204
+  },
+  {
+    "FIELD1":173,
+    "Location":"98 Lincoln Ave Bronx, NY",
+    "District":"BX05",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"WM-Harlem River",
+    "Lat":40.8076777,
+    "Lon":-73.9295616,
+    "borocd":205
+  },
+  {
+    "FIELD1":174,
+    "Location":"98 Lincoln Ave Bronx, NY",
+    "District":"BX06",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"WM-Harlem River",
+    "Lat":40.8076777,
+    "Lon":-73.9295616,
+    "borocd":206
+  },
+  {
+    "FIELD1":175,
+    "Location":"98 Lincoln Ave Bronx, NY",
+    "District":"BX07",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"WM-Harlem River",
+    "Lat":40.8076777,
+    "Lon":-73.9295616,
+    "borocd":207
+  },
+  {
+    "FIELD1":176,
+    "Location":"98 Lincoln Ave Bronx, NY",
+    "District":"BX08",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"WM-Harlem River",
+    "Lat":40.8076777,
+    "Lon":-73.9295616,
+    "borocd":208
+  },
+  {
+    "FIELD1":177,
+    "Location":"98 Lincoln Ave Bronx, NY",
+    "District":"BX09",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"WM-Harlem River",
+    "Lat":40.8076777,
+    "Lon":-73.9295616,
+    "borocd":209
+  },
+  {
+    "FIELD1":178,
+    "Location":"98 Lincoln Ave Bronx, NY",
+    "District":"BX10",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"WM-Harlem River",
+    "Lat":40.8076777,
+    "Lon":-73.9295616,
+    "borocd":210
+  },
+  {
+    "FIELD1":179,
+    "Location":"98 Lincoln Ave Bronx, NY",
+    "District":"BX11",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"WM-Harlem River",
+    "Lat":40.8076777,
+    "Lon":-73.9295616,
+    "borocd":211
+  },
+  {
+    "FIELD1":180,
+    "Location":"98 Lincoln Ave Bronx, NY",
+    "District":"BX12",
+    "Material":"Refuse",
+    "Primary.Disposal.Facility":"WM-Harlem River",
+    "Lat":40.8076777,
+    "Lon":-73.9295616,
+    "borocd":212
+  }
+]

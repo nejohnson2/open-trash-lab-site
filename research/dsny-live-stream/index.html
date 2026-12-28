@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>DSNY Data Live Stream | Open Trash Lab</title>
+	<meta name="description" content="Open Trash Lab: projects, events and research to help citizens understand urban waste.">
+	<link rel="shortcut icon" href="../../img/icon-trash-can2.ico">
+	<link href="../../css/bootstrap.min.css" rel="stylesheet">
+	<link href="../../css/landfill-info.css" rel="stylesheet">
+	<link href="../../css/style.css" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=Open+Sans:400,300,600,700,800&display=swap" rel="stylesheet">
+	<script src="../../js/d3.min.js"></script>
+</head>
+<body>
+<div id="wrap">
+	<div id="mainHeader" class="container-narrow">
+		<div id="navigation">
+			<a href="../../projects/">【 PROJECTS 】</a>
+			<a href="../../events/">【 EVENTS 】</a>
+			<a href="../../research/">【 RESEARCH 】</a>
+			<a href="../../about/">【 ABOUT 】</a>
+		</div>
+		<a href="../../"><img src="../../img/banner.png" alt="Open Trash Lab"></a>
+	</div>
+<div class="container-narrow">
+
+	<h2 style="margin-left:40px;font-weight:300;">DSNY Data Live Stream <span style="color:#00AEEF;">›</span></h2>
+	<hr>
+</div>
+<div id="viz" class="container"></div>
+<div class="container-narrow">
+	<p><small>*This chart shows October 2013 to May 2014, the period discussed below. NYC has since added the data for November and December 2013.</small></p><br>
+</div>
+<div class="container-supernarrow">
+	<p>The above chart shows each of New York City's 59 community districts and the amount of waste they produce each month.  The dataset is relatively new and has only been published monthly since the start of 2014.  The dataset also includes numbers from October 2013 but lacks data from November and December of the same year(hence the stagnant line).  The chart above is currently using the <a href="https://data.cityofnewyork.us/City-Government/DSNY-Monthly-Tonnage-Data/ebb7-mvp5">NYC Open Data API</a> to pull in the data, thus making it a real time chart.</p>
+	<p>In NYC there are 59 community districts.  In this chart, they are displayed as a three digit number.  The first digit refers to the borough organized in alphabetical order(ie 4** Queens, 5** Staten Island).  The following two digits are the specific district within the borough.  This method follows standard city procedure.</p>
+	<p>Though the chart only shows five months of tonnage data, there are several interesting points to note.  On first glance, it is clear their is a significant drop in the amount of waste collected in the month of February.  This may relate the the intense winter in New York in which the DSNY is responsible for plowing streets.</p>
+	<p>
+</div>
+
+
+
+
+<script>
+function lineChart(el, series, right) {
+  var margin = {top: 20, right: right, bottom: 30, left: 60}, W = 960, H = 600,
+      width = W - margin.left - margin.right, height = H - margin.top - margin.bottom;
+  var x = d3.time.scale().range([0, width]), y = d3.scale.linear().range([height, 0]);
+  var color = d3.scale.category20().domain(series.map(function(s) { return s.name; }));
+  var line = d3.svg.line().x(function(d) { return x(d.date); }).y(function(d) { return y(d.refuse); });
+  var all = d3.merge(series.map(function(s) { return s.values; }));
+  x.domain(d3.extent(all, function(d) { return d.date; }));
+  y.domain([0, d3.max(all, function(d) { return d.refuse; })]).nice();
+  d3.select(el).html("");
+  var svg = d3.select(el).append("svg").attr("viewBox", "0 0 " + W + " " + H)
+    .append("g").attr("transform", "translate(" + margin.left + "," + margin.top + ")");
+  svg.append("g").attr("class", "x axis").attr("transform", "translate(0," + height + ")")
+    .call(d3.svg.axis().scale(x).orient("bottom").ticks(8).tickFormat(d3.time.format("%b %Y")));
+  svg.append("g").attr("class", "y axis").call(d3.svg.axis().scale(y).orient("left"))
+    .append("text").attr("transform", "rotate(-90)").attr("y", 6).attr("dy", ".71em")
+    .style("text-anchor", "end").text("Refuse (tons)");
+  var g = svg.selectAll(".city").data(series).enter().append("g").attr("class", "city")
+    .on("mouseover", function() { d3.select(this).classed("on", true); this.parentNode.appendChild(this); })
+    .on("mouseout", function() { d3.select(this).classed("on", false); });
+  g.append("path").attr("class", "line").attr("d", function(d) { return line(d.values); })
+    .style("stroke", function(d) { return color(d.name); }).append("title").text(function(d) { return d.name; });
+  // keep the end labels from overlapping when there are few enough to fit
+  series.forEach(function(s) { s.y = y(s.values[s.values.length - 1].refuse); });
+  if (series.length < 30) {
+    var o = series.slice().sort(function(a, b) { return b.y - a.y; });
+    for (var i = 1; i < o.length; i++) if (o[i - 1].y - o[i].y < 12) o[i].y = o[i - 1].y - 12;
+  }
+  g.append("text").attr("x", width + 4).attr("dy", ".35em").attr("y", function(d) { return d.y; }).text(function(d) { return d.name; });
+}
+// Monthly tonnage by community district, from NYC Open Data
+function tonnage(from, to, done) {
+  var q = "month >= '" + from + "' AND month <= '" + to + "'";
+  d3.json("https://data.cityofnewyork.us/resource/ebb7-mvp5.json?$limit=50000&$order=month&$where=" + encodeURIComponent(q), function(error, data) {
+    if (error || !data || !data.length) { d3.select("#viz").html("<p>The chart could not load. Its data comes from NYC Open Data, which may be unavailable right now.</p>"); return; }
+    var parse = d3.time.format("%Y / %m").parse;
+    data.forEach(function(d) { d.date = parse(d.month); d.refuse = +d.refusetonscollected || 0; });
+    done(data);
+  });
+}
+
+tonnage("2013 / 10", "2014 / 05", function(data) {
+  var series = d3.nest().key(function(d) { return d.borough_id + d.communitydistrict; }).sortKeys(d3.ascending).entries(data)
+    .map(function(e) { return {name: e.key, values: e.values}; });
+  lineChart("#viz", series, 50);
+});
+</script>
+</div>
+</body>
+</html>

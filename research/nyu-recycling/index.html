@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>NYU Recycling By Building | Open Trash Lab</title>
+	<meta name="description" content="Open Trash Lab: projects, events and research to help citizens understand urban waste.">
+	<link rel="shortcut icon" href="../../img/icon-trash-can2.ico">
+	<link href="../../css/bootstrap.min.css" rel="stylesheet">
+	<link href="../../css/landfill-info.css" rel="stylesheet">
+	<link href="../../css/style.css" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=Open+Sans:400,300,600,700,800&display=swap" rel="stylesheet">
+	<script src="../../js/d3.min.js"></script>
+</head>
+<body>
+<div id="wrap">
+	<div id="mainHeader" class="container-narrow">
+		<div id="navigation">
+			<a href="../../projects/">【 PROJECTS 】</a>
+			<a href="../../events/">【 EVENTS 】</a>
+			<a href="../../research/">【 RESEARCH 】</a>
+			<a href="../../about/">【 ABOUT 】</a>
+		</div>
+		<a href="../../"><img src="../../img/banner.png" alt="Open Trash Lab"></a>
+	</div>
+<div class="container-narrow">
+
+	<h2 style="margin-left:40px;font-weight:300;">NYU Recycling By Building <span style="color:#00AEEF;">›</span></h2>
+	<hr>
+</div>
+<div class="container-supernarrow">
+	<div class="media">
+	<p> The following chart is generated from data collected by the NYU Sustainability Department regarding the number of recycling bags placed outside for collection at NYU buildings.  These numbers represent the total number of bags collected during the week of October 21-27th with the aid of NYU students counting the bags outside each building.</p>
+	<p>  For the majority of NYU buildings, recycling is collected through a private hauler, Action Carting Services.  There are however, a few buildings whose waste is collected directly by the Department of Sanitation.</p>
+	<br>
+	<br>
+	</div>
+</div>
+
+<div id="nyu"></div>
+
+
+<script>
+var margin = {top: 20, right: 20, bottom: 155, left: 40},
+    width = 960 - margin.left - margin.right,
+    height = 500 - margin.top - margin.bottom;
+
+var x = d3.scale.ordinal()
+    .rangeRoundBands([0, width], .1);
+
+var y = d3.scale.linear()
+    .range([height, 0]);
+
+var xAxis = d3.svg.axis()
+    .scale(x)
+    .orient("bottom");
+
+var yAxis = d3.svg.axis()
+    .scale(y)
+    .orient("left");
+
+var svg = d3.select("div#nyu").append("svg")
+    .attr("viewBox", "0 0 960 500")
+  .append("g")
+    .attr("transform", "translate(" + margin.left + "," + margin.top + ")");
+
+d3.json("../../data/nyu-recycling.json", function draw(data) {
+
+  x.domain(data.map(function(d) { return d.building; }));  
+  y.domain([0, d3.max(data, function(d) { return d.total+2; })]);//number up the y-axis
+
+  svg.append("g")
+      .attr("class", "x axis")
+      .attr("transform", "translate(0," + height + ")")
+      .call(xAxis)
+      .selectAll("text") // this section below rotats the text of the x-axis
+      	.style("text-anchor", "end")
+      	.attr("dx", "-.8em")
+      	.attr("dy", ".15em")
+      	.attr("transform", function(d) { return "rotate(-65)" });
+
+  svg.append("g")
+      .attr("class", "y axis")
+      .call(yAxis)
+    .append("text")
+      .attr("transform", "rotate(-90)") //the text on the y-axis
+/*       .attr("transform", "translate(200,0)") */
+      .attr("y", 6)
+      .attr("dy", ".71em")
+      .style("text-anchor", "end")
+      .text("Bags per week");
+
+  svg.selectAll(".bar")
+      .data(data)
+    .enter().append("rect")
+      .attr("class", "bar")
+      .attr("x", function(d) { return x(d.building); })
+      .attr("width", x.rangeBand())
+      .attr("y", function(d) { return y(d.total); })
+      .attr("height", function(d) { return height - y(d.total); });
+
+});
+</script>
+</div>
+</body>
+</html>

@@ -1,0 +1,233 @@
+html {
+	position: relative;
+	min-height: 100%;
+}
+body {
+	font-family: 'Open Sans', sans-serif;
+	/* Margin bottom by footer height */
+	margin-bottom: 0px;
+
+}
+#wrap {
+    min-height: 100%;
+    height: auto !important;
+    /* Negative indent footer by its height */
+    margin: 0 auto -60px;
+    /* Pad bottom by footer height */
+    padding: 0 0 60px; /* padding between content and footer */
+}
+
+/******* Container for image and navigation *********/
+#mainHeader {
+	width: 960px;
+	height: 310px;
+	position: relative;
+/* 	border: 1px solid black; */
+}
+#mainHeader img {
+	width: 100%;
+	margin: auto;
+	position: absolute;
+/* 	border: 1px solid green; */
+}
+#navigation {
+	display: inline;
+	position: absolute;
+	padding-right:20px;
+	padding-top: 25px;
+	right: 10px;
+	z-index: 100;
+/* 	border: 1px solid red; */
+}
+#navigation a {
+	color: #777777;
+	padding-left: 25px;
+/* 	border: 1px solid pink; */
+}
+#navigation a:hover {
+	text-decoration: none;
+	opacity: 0.7;
+}
+
+/******* end *********/
+
+.container-narrow {
+	margin: 0 auto;
+	max-width: 960px;
+	background-color: white;
+}
+.container-supernarrow {
+	margin: 0 auto;
+	max-width: 700px;
+}
+.container-narrow > hr {
+	margin: 30px 0;
+}
+
+
+/**** Project Icons on Project Page ******/
+#projectRow {
+	text-align: center;
+	margin: auto;
+}
+#projectRow .span4{
+	width:300px;
+	margin-left: 8px;
+	margin-right: 8px;
+	margin-top: 20px;
+	vertical-align: top;	
+	display: inline-block;
+}
+#stretcher {
+    width: 100%;
+    display: inline-block;	
+}
+
+#projectRow .span4 h2 {
+	font-weight: bold;
+	line-height: 40px;
+}
+#projectRow .span4 img {
+	color: #E5E8E9;
+	padding: 4px;
+	border: #E5E8E9 2px solid;
+}
+#projectRow p {
+	text-align: center;
+}
+a:hover{
+	color:black;
+	text-fill-color: red;
+	font-weight: 250;
+	opacity: 0.7;
+}
+.buttoncolor {
+	background-color:#00AEEF;
+	font-weight:300;
+	margin-right: 15px;
+	width:280px;
+	border-color: #00AEEF;
+}
+.imageBorder {
+	padding: 4px;
+	border: #E5E8E9 2px solid;
+	display: block;
+	margin: auto;
+}
+/***** Landfill Map ******/
+#map-canvas { 
+	height: 100%;
+	margin: 0px;
+	padding: 0px;
+}
+
+/******** Vizualization Styling *********/
+svg {
+	margin-left: 105px;
+	border: #E5E8E9 2px solid;
+}
+.axis path,
+.axis line {
+  fill: none;
+  stroke: #000;
+  shape-rendering: crispEdges;
+}
+
+.bar {
+  fill: #00AEEF;
+}
+
+.x.axis path {
+  display: none;
+}
+
+/********* Blog posts on the stories page (currently named research page(!) *******/
+
+.story {
+	/* display: block; */
+	padding-bottom: 40px;
+}
+.story img {
+	float: left;
+	margin: 0px 30px 15px 15px;
+	border: 1px solid #E5E8E9;
+	padding: 5px;
+}
+.story a {
+	color: black;
+}
+.story a:hover {
+	color: #777777;
+	text-decoration: none;
+	opacity: 0.7;
+}
+.story img:hover {
+	opacity: 1;
+}
+.story h3 {
+	font-weight: 300;
+}
+.story p {
+	text-align: justify;
+}
+
+/**************** CSS for the columns on the research page*****************************/
+#research-container {
+	padding-bottom: 40px;
+}
+#research-notes {
+	padding: 0px 20px 0px 40px;
+}
+#research-twitter {
+	padding: 0px 20px 0px 30px;	
+}
+
+/***** Any long paragraph uses this media tag ******/
+.media {
+	margin-bottom: 40px;
+}
+.media p {
+	text-align: justify;
+}
+
+
+/******** Additions for the static site *********/
+svg { display: block; width: 100%; max-width: 960px; height: auto; margin: 0 auto 10px; font: 10px sans-serif; }
+.line { fill: none; stroke-width: 1.5px; }
+.city.on .line { stroke-width: 5px; }
+.city.on text { fill: red; font-weight: bold; }
+#viz { max-width: 960px; min-height: 200px; }
+#projectRow .span4 img { width: 240px; height: 165px; object-fit: cover; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; margin-bottom: 20px; }
+.gallery img { width: 100%; height: 110px; object-fit: cover; }
+.filters { display: flex; gap: 10px; margin: 20px 0; }
+.filters select { width: 160px; }
+.container-narrow, .container-supernarrow { overflow-wrap: break-word; }
+.container-narrow img, .container-supernarrow img { max-width: 100%; }
+
+@media (max-width: 991px) {
+	#mainHeader { width: 100%; height: auto; }
+	#mainHeader img { position: static; }
+	#navigation { display: block; position: static; padding: 10px 5px 0; text-align: center; }
+	#navigation a { padding: 0 6px; }
+	.container-narrow, .container-supernarrow { padding-left: 15px; padding-right: 15px; }
+	.container-narrow .container-supernarrow { padding-left: 0; padding-right: 0; }
+	#mainHeader.container-narrow { padding-left: 0; padding-right: 0; }
+}
+@media (max-width: 767px) {
+	h2 { margin-left: 0 !important; font-size: 26px; }
+	#navigation a { font-size: 11px; padding: 0 1px; }
+	.container-supernarrow img { float: none !important; margin-left: auto !important; margin-right: auto !important; display: block; }
+	#avisit img { width: 100%; }
+	.media p, .story p { text-align: left; }
+	#research-notes { padding: 0 15px; }
+	.story img { margin-left: 0; width: 90px; height: 90px; }
+	.article { height: auto; padding-left: 0; margin-top: 30px; }
+	.canvas, .half { float: none; width: 100%; height: auto; padding-left: 0; }
+	.buttoncolor { margin: 0 0 10px; }
+	pre { overflow-x: auto; }
+	.table { margin-left: 0 !important; }
+	.table td, .table th { overflow-wrap: anywhere; font-size: 13px; }
+	.table-responsive { overflow-x: auto; }
+	.table-responsive td, .table-responsive th { font-size: 11px; padding: 4px !important; white-space: normal !important; }
+}

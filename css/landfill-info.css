@@ -1,0 +1,65 @@
+.article {
+	box-sizing: border-box;
+	display: block;
+	height: 122px;
+	line-height: 17px;
+	margin-top: 60px;
+	margin-bottom: 80px;
+	padding-left: 50px;
+	position: relative;
+}
+.canvas {
+	-webkit-font-smoothing: antialiased;
+	box-sizing: border-box;
+	display: block;
+	float: left;
+	height: 162px;
+	line-height: 17px;
+	padding-top: 15px;
+	padding-left: 60px;
+	text-rendering: optimizelegibility;
+	width: 420px;
+
+}
+.canvas2 {
+	-webkit-font-smoothing: antialiased;
+	box-sizing: border-box;
+	display: block;
+	float: left;
+	height: 762px;
+	line-height: 17px;
+	padding-top: 10px;
+	padding-left: 40px;
+	text-rendering: optimizelegibility;
+	width: 521px;
+}
+pre {
+	height: 100px;
+	background-color: rgb(57,57,57);
+	-webkit-font-smoothing: antialiased;
+	box-sizing: border-box;
+}
+.canvas2 pre {
+	height: 650px;
+	background-color: rgb(57,57,57);
+	-webkit-font-smoothing: antialiased;
+	box-sizing: border-box;
+	color: white;
+}
+.half {
+	display: block;
+	float: left;
+	padding-left: 50px;
+}
+.req {
+	color: rgb(247,206,134);
+}
+.wht {
+	color: white;
+}
+.eql {
+	color: #00AEEF;
+}
+.var {
+	color: rgb(220,136,68);
+}

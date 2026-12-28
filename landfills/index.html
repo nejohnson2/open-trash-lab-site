@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Landfills In the United States | Open Trash Lab</title>
+	<meta name="description" content="Open Trash Lab: projects, events and research to help citizens understand urban waste.">
+	<link rel="shortcut icon" href="../img/icon-trash-can2.ico">
+	<link href="../css/bootstrap.min.css" rel="stylesheet">
+	<link href="../css/landfill-info.css" rel="stylesheet">
+	<link href="../css/style.css" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=Open+Sans:400,300,600,700,800&display=swap" rel="stylesheet">
+
+</head>
+<body>
+<div id="wrap">
+	<div id="mainHeader" class="container-narrow">
+		<div id="navigation">
+			<a href="../projects/">【 PROJECTS 】</a>
+			<a href="../events/">【 EVENTS 】</a>
+			<a href="../research/">【 RESEARCH 】</a>
+			<a href="../about/">【 ABOUT 】</a>
+		</div>
+		<a href="../"><img src="../img/banner.png" alt="Open Trash Lab"></a>
+	</div>
+<div class="container-narrow">
+	<h2 style="margin-left:40px;font-weight:300;">Landfills In the United States <span style="color:#00AEEF;">›</span></h2>
+	<hr>
+	<div style="text-align:center;">
+		<img src="../img/landfill-banner-2.jpg" width="85%" class="img-rounded imageBorder" alt="">
+
+		<br>
+			<a href="../view-landfills/" type="button" class="btn btn-primary buttoncolor">Full List of Landfills</a>
+			<a href="../data/landfills.json" type="button" class="btn btn-primary buttoncolor" style="background-color:#c3c3c3; border-color:#e5e5e5;">Raw JSON</a>
+		<hr>
+		<div class="container-supernarrow">
+			<p>Our country is populated with sanitary landfills, but where are they? By using the Environmental Protection Agency's MSW permit database, this map plots all of the landfills in the country starting with the ones closest to you. </p>
+		</div>
+	</div>
+	<hr>
+	<div class="article">
+		<div class="canvas">
+			<pre>
+				<code> 
+<span class="req">//Request JSON Feed</span><br><span class="var">var </span><span class="wht">url</span><span class="eql"> = </span><span class="wht">opentrashlab.com/data/landfills.json</span>
+				</code>
+			</pre>
+		</div>
+		<div class="half">
+			<h2 style="font-weight: 300;">Landfill API</h2>
+			<p>Use the Landfill API to access data about all of the <br>landfills located in the United States.<br><small>This is a snapshot of EPA data from 2013.</small></p>
+		</div>
+	</div>
+	<hr>
+	<h2 style="font-weight: 300;">Landfill Hunting <span style="color:#00AEEF;">›</span></h2>
+	<hr>
+		<img src="../img/crowdcrafting-img.jpg" width="85%" class="img-rounded imageBorder" alt="">
+		<br>
+	<div class="container-supernarrow">
+		<div class="media">	
+
+			<p> Landfill Hunting is a application for PyBossa that allows you to crowdsource landfill data using Microsoft Bing images.</p>
+			<p> This application uses location information from the EPA regarding landfills across the United States. The information specifies the latitude and longitude of landfills as well as other miscellaneous information about each individual landfill. Through this PyBossa app, researchers at Open Trash Lab hope to increase landfill awareness as well as contribute data to help better understand landfills and bring that information into the public discourse.</p>
+			<p>With this app, we are asking participants to use Microsoft Bing images to identify and outline landfills throughout the United States. Once completed, we will begin to process and visualize the data in order to bring about awareness of trash and further the scientific discourse around landfills. We also plan to deploy a series of PyBossa apps that crowdsource other information such the surrounding environment of a landfill including homes, schools, waterways and urban dwellings.</p>
+			<p><a href="http://crowdcrafting.org/app/landfill">Start Contributing Now!</a></p>
+		</div>
+	</div>
+	<hr>
+	<h2 style="font-weight: 300;">Data and the Government Shutdown</h2>
+	<br>
+	<div class="container-supernarrow">
+		<div class="media">	
+			<p> The Landfill API was developed during the 2013 government shutdown.  Prior to the government shutdown, this data from the EPA was being used to map the locations of all of the landfills in the country.  In order to accomplish this, it was necessary to compile all of the data from the EPA Echo database into a single JSON file.  This file contained all of the columns and fields in the EPA Echo database related to landfills.</p>
+			<p> When the 2013 government shutdown took place, the EPA Echo database become offline.  Thus, the data which had previously been harvested from the EPA Echo database and used in the 'A Landfill Near Your' project, was now the only accessible data concerning the status of landfills throughout the country.  Therefore, the importance of sharing this data was clearly seen and the Landfill API was developed to share what could not be found elsewhere.</p>
+			<p> Following the reopening of the government, the EPA Echo database has returned to operational status allowing public access to landfill information.  This incident, however, provided even further reasoning for citizen involvement in data acquisition, storage and analysis.  The Landfill API will continue to operate on the Open Trash Lab website for as long as there are landfills to produce data.</p>
+		</div>
+	</div>
+	<br>
+	<br>
+	<br>
+</div>
+</div>
+</body>
+</html>
